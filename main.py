@@ -1,3 +1,6 @@
+print("Assalomu alaykum!")
+print()
+
 mahsulot = "Kitob"
 narx = 45_000
 soni = 3
